@@ -1,0 +1,16 @@
+sentimantal/.env
+sentimantal/main.env
+sentimantal/keys.txt
+*.env
+keys.txt
+.dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+sentimantal/data/training.1600000.processed.noemoticon.csv
+sentimantal/data/youtube_comments_cleaned.csv
